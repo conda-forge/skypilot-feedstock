@@ -1,5 +1,5 @@
 context:
-  version: "0.14.3"
+  version: "0.15.0"
 
 recipe:
   name: skypilot-split
@@ -7,7 +7,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/s/skypilot/skypilot-${{ version }}.tar.gz
-  sha256: 9d228f1932008ba7eaefa271f7902d5f1244f3c5654d514d3fdd3b8712b61f94
+  sha256: 4aa6a13d33a7fa3742eaff8536eef870807f27062b6f61f0abff517e2c525466
   patches:
     # pip-check looks for casbin, which was renamed to pycasin upstrean.
     - casbin_is_pycasbin.patch
