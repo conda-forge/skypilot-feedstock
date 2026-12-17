@@ -8,9 +8,6 @@ recipe:
 source:
   url: https://pypi.org/packages/source/s/skypilot/skypilot-${{ version }}.tar.gz
   sha256: 4aa6a13d33a7fa3742eaff8536eef870807f27062b6f61f0abff517e2c525466
-  patches:
-    # pip-check looks for casbin, which was renamed to pycasin upstrean.
-    - casbin_is_pycasbin.patch
 
 build:
   number: 0
